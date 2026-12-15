@@ -12,3 +12,6 @@ Today i learn Lists,for loop,while loop,if else statements
 
 ## December 14-12-2026
 Today i learn range function in for loop,learn how to use functions,local variable,global variable,learn about arguments,dictionary
+
+## December 15-12-2026
+Today i learn how to import file and how import a function in an another file 
