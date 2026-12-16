@@ -15,3 +15,6 @@ Today i learn range function in for loop,learn how to use functions,local variab
 
 ## December 15-12-2026
 Today i learn how to import file and how import a function in an another file 
+
+## December 16-12-2026
+Today i learn how to import file and Little bit of exception handling
