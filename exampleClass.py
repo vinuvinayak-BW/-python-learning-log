@@ -1,13 +1,13 @@
 class myclass:
-    def hello(andi,kundi):
-        andi.name=kundi
-    def print_name(andi):
-        print(andi.name)
+    def hello(bi,ku):
+        andi.name=ku
+    def print_name(bi):
+        print(bi.name)
 
 x=myclass()
 y=myclass()
 name="vinu"
 x.hello(name)
-y.hello("puran")
+y.hello("piano")
 x.print_name()
 y.print_name()
