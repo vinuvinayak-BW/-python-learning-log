@@ -21,3 +21,6 @@ Today i learn how to import file and Little bit of exception handling
 
 ## December 19-12-2026
 Today i learn Local, nonlocal, and global scope basics: How variables behave inside nested functions and at the function/module level using examples like do_local(), do_non_local(), and do_global()
+
+## December 24-12-2026
+Today i learn subclass and how acquireinheritance from a class
