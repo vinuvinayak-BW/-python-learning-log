@@ -24,3 +24,7 @@ Today i learn Local, nonlocal, and global scope basics: How variables behave ins
 
 ## December 24-12-2026
 Today i learn subclass and how acquireinheritance from a class
+
+## December 25-12-2026
+
+Today i learn meathod overriding
