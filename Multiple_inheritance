@@ -1,0 +1,18 @@
+class first:
+    def displayFirst(self):
+        print("first class")
+class second:
+    def displaySecond(self):
+        print("Second class")  
+
+
+class third(first,second):
+    def display_third(self):
+       print("third class")
+
+x=third()
+x.displayFirst()
+x.displaySecond()
+x.display_third()
+
+print(third.__mro__ )
