@@ -28,3 +28,6 @@ Today i learn subclass and how acquireinheritance from a class
 ## December 25-12-2026
 
 Today i learn meathod overriding
+
+## December 28-12-2026
+Today i learn inheritance and multiple_inheritance
