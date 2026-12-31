@@ -34,3 +34,11 @@ Today i learn inheritance and multiple_inheritance
 
 ## December 30-12-2026
 Today i learn operator overloading 
+
+## December 30-12-2026
+Date and time basics: Import the datetime module and use datetime.now(), date.today(), or custom datetime objects 
+Formatting dates and times,Date and time differences
+
+File operations and modes: Open files with open() using modes like write (w), binary write (wb), or with blocks that close files automatically
+Reading and writing file content, PIP and libraries
+
